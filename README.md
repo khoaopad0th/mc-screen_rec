@@ -19,6 +19,7 @@ Record now, render to MP4 later.
 | 📋 Recording list | Select multiple clips to render or delete |
 | ⚡ Normal / Fast modes | One clip at a time, or several at once |
 | 🔋 Crash recovery | Continue, Restart or Later |
+| 📱 Support Mobile Launcher |  mojo launcher, pojav launcher, horizon launcher and more | 
 
 ## 📥 Installation
 
