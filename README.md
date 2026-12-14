@@ -1,4 +1,4 @@
-# 🎬 Screen Recorder
+# 🎬 Mc Screen Rec
 
 [![build](https://github.com/khoaopad0th/mc-screen_rec/actions/workflows/build.yml/badge.svg)](https://github.com/khoaopad0th/mc-screen_rec/actions/workflows/build.yml)
 ![Minecraft](https://img.shields.io/badge/Minecraft-1.21.11-62B47A)
